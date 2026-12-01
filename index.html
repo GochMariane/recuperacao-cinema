@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cinema CineClube</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <header>
+    <h1>Cinema CineClube</h1>
+    <nav aria-label="Menu principal">
+      <ul class="menu">
+        <li><a href="#destaque">Filmes em Cartaz</a></li>
+        <li><a href="#ingresso">Comprar Ingresso</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="destaque" class="cartao cartao-filmes">
+      <h2>Mostra de Filmes Clássicos</h2>
+
+       <div class="posters">
+        <img src="Pôster de Interstellar.jpg"
+             alt="Pôster do filme Interstellar">
+        <img src="Pôster de Coringa.jpg"
+             alt="Pôster do filme Coringa">
+        <img src="Pôster de SOUL.jpg"
+             alt="Pôster do filme Soul">
+       </div>
+
+      <p><strong>Em cartaz: Interstellar (Ficção) | Coringa (Drama) | Soul (Animação)</strong></p>
+    </section>
+
+    <hr>
+
+    <section id="ingresso" class="cartao cartao-form">
+      <h2>Compra de Ingresso</h2>
+
+      <form action="#" method="post">
+        <p>
+          <label for="nome">Nome do Cliente:</label><br>
+          <input type="text" id="nome" name="nome" required minlength="3" autocomplete="name">
+        </p>
+
+        <p>
+          <label for="email">E-mail do Cliente:</label><br>
+          <input type="email" id="email" name="email" required autocomplete="email">
+        </p>
+
+        <fieldset>
+          <legend>Escolha o filme:</legend>
+          <p>
+            <label for="titulo">Título do Filme:</label><br>
+            <input type="text" id="titulo" name="titulo" required>
+          </p>
+          <p>
+            <label for="genero">Gênero:</label><br>
+            <input type="text" id="genero" name="genero" required>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Tipo de Ingresso:</legend>
+          <p>
+            <input type="radio" id="inteira" name="tipo" value="inteira" required>
+            <label for="inteira">Ingresso Inteira</label>
+          </p>
+          <p>
+              <input type="radio" id="meia" name="tipo" value="meia">
+              <label for="meia">Ingresso Meia-Entrada</label>
+          </p>
+        </fieldset>
+
+        <button type="submit">Comprar Ingresso</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© Cinema CineClube - Desde 1998</p>
+  </footer>
+
+</body>
+</html>
